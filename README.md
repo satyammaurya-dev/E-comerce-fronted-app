@@ -4,7 +4,7 @@ WDM STORE is a responsive e-commerce frontend application built using React. It 
 
 ## 🌐 Live Demo
 
-[View Live Project](YOUR_LIVE_PROJECT_URL)
+[View Live Project](https://e-comerce-fronted-app.vercel.app/)
 
 ## ✨ Features
 
